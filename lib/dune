@@ -1,0 +1,7 @@
+(library 
+ (foreign_stubs
+  (include_dirs include)
+  (flags :standard -O0)
+  (language c)
+  (names stub_heapdump stub_heap_iter perfetto_file_writer))
+ (name oheapdump))

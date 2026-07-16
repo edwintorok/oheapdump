@@ -1,0 +1,4 @@
+(executable
+ (public_name oheapdump)
+ (name main)
+ (libraries oheapdump))
