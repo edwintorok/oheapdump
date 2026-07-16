@@ -22,6 +22,12 @@ Although this requirement can be removed to require just a file and seek operati
 
 Curently it is very closely tied to compiler internals, so only works on OCaml 5.5
 
+## Sample output
+
+<img width="100%" alt="Screenshot of Perfetto showing main.ml reference" src="https://github.com/user-attachments/assets/8a45c650-80d1-4928-b1a5-9048923dfbff" />
+<img width="100%" alt="Screenshot of Perfetto showing memory usage flamegraph" src="https://github.com/user-attachments/assets/91e06bcf-c790-46f7-9877-2ef7dac2055f" />
+
+
 ## Regenerating heap_graph.pzc.h
 
 The generated headers are included in this repository, and they don't have any external dependencies.
